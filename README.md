@@ -1,1 +1,1 @@
-# Skill-Exchange-Platform
+Skill Exchange Platform is a Java full-stack desktop application that enables users to register their skills, discover others with complementary expertise, and book peer-to-peer learning sessions. The backend exposes RESTful APIs built with Spring Boot, with data persistence handled via Hibernate ORM on a MySQL database. The desktop UI is built using Java Swing/AWT. Features include skill listing, smart match-making using HashMap and PriorityQueue, session booking, and a user rating system.
